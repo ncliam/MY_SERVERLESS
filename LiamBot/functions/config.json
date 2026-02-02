@@ -1,0 +1,6 @@
+{
+  "FIREBASE_PROJECT": "nclservice",
+  "FIREBASE_LOCATION": "asia-southeast1",
+  "FIREBASE_QUEUE": "laundry",
+  "FIREBASE_FUNCTION": "liambot"
+}

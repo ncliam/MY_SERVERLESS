@@ -1,0 +1,10 @@
+{
+  "FIREBASE_PROJECT": "nclservice",
+  "FIREBASE_LOCATION": "us-central1",
+  "FIREBASE_QUEUE": "lpr",
+  "FIREBASE_FUNCTION": "lpr",
+  "FIRBASE_FIRESTORE": "laparisienne",
+  "SECRET_KEY": "laparisienne",
+  "KAFKA_BOOTSTRAP_SERVERS": "180.93.137.4:9092",
+  "KAFKA_TOPIC_ORDERS": "orders"
+}
